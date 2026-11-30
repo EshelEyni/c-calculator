@@ -4,6 +4,8 @@ cd /d "%~dp0"
 rem Build the calculator with the Microsoft C compiler (cl.exe).
 rem
 rem vcvars64.bat sets up the paths so "cl" can be found.
+rem It calls vswhere.exe, so we add vswhere's folder to PATH first.
+set "PATH=%PATH%;C:\Program Files (x86)\Microsoft Visual Studio\Installer"
 call "C:\Program Files\Microsoft Visual Studio\18\Community\VC\Auxiliary\Build\vcvars64.bat" >nul
 
 rem cl          = the C compiler
